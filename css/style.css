@@ -1,5 +1,95 @@
-    body {
-      background-image: url("/imagens/frutiger-wallpaper.jpg");
+  
+  body{
+     font-family: Arial, Helvetica, sans-serif;
+     font-size:18px;
+     color:#2d475a;
+     background: #efeab8;
+     margin:0;
+     padding:0;
+}
+
+h1{
+    font-size: 40px;
+    color:#4f9bff;
+    margin: 20px 0 10px 0;
+
+}
+
+h3{
+    font-size: 20px;
+    color:#2d475a;
+    margin: 15px 0 10px 0;
+}
+
+  section{
+    background:#000000dc;
+    width:700px;
+    margin:40px auto;
+    padding: 30px;
+
+  }
+
+img{
+  display: block;
+  width: 20%;
+
+
+
+}
+.foto-perfil {
+   width: 220px;
+   height: 330px;
+   margin: 20px auto;
+   padding: 20px;
+   border-radius: 50%;
+}
+
+
+
+
+
+nav{
+    background: #001741;
+    padding:15px 20px;
+    margin:0;
+}
+
+
+
+
+.menu-link{
+       display: inline-block;
+       font-size: 30px;
+       font-weight: bold;
+       margin: 0 20px 0 0;
+      background: #efeab8;
+      padding:10px 20px;
+      color: #8b727b;
+}
+    
+
+.menu-link{
+       display: inline-block;
+       font-size: 30px;
+       font-weight: bold;
+       margin: 0 20px 0 0;
+      background: #000000;
+      padding:10px 20px;
+      color: #577971;
+}
+
+
+foto-perfil {
+   width: 210px;          /* Largura e altura precisam ser iguais */
+   height: 220px;         /* Mudei de 330px para 220px para formar um círculo */
+   margin: 20px auto;
+   border-radius: 30%;
+   object-fit: cover;   
+}
+  
+  
+  body {
+      background-image: url("/imagens/fundo\ do\ site.jpeg");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -55,3 +145,29 @@
 .card-btn:hover {
   background: #004c99;
 }
+
+.card-container {
+    display: flex;          /* Coloca os cartões lado a lado */
+    gap: 20px;              /* Cria um espaço de 20px entre eles */
+    justify-content: center;/* Centraliza os cartões na tela */
+    padding: 20px;
+}
+
+.card {
+    flex: 1;                /* Faz os dois cartões terem exatamente a mesma largura */
+    max-width: 500px;       /* Evita que fiquem largos demais em telas grandes */
+    border: 1px solid #ccc; /* Borda para destacar a "tela" */
+    border-radius: 8px;     /* Cantos arredondados */
+    overflow: hidden;       /* Garante que a imagem respeite os cantos arredondados */
+}
+
+.card-img {
+    width: 100%;            /* Faz a imagem ocupar toda a largura do cartão */
+    height: 250px;          /* Altura fixa para as duas imagens ficarem alinhadas */
+    object-fit: cover;      /* Corta a imagem sem esticar ou distorcer */
+}
+
+.card-body {
+    padding: 15px;          /* Dá respiro para o texto não encostar nas bordas */
+}
+
