@@ -155,9 +155,9 @@ foto-perfil {
 
 .card {
     flex: 1;                /* Faz os dois cartões terem exatamente a mesma largura */
-    max-width: 500px;       /* Evita que fiquem largos demais em telas grandes */
-    border: 1px solid #ccc; /* Borda para destacar a "tela" */
-    border-radius: 8px;     /* Cantos arredondados */
+    max-width: 900px;       /* Evita que fiquem largos demais em telas grandes */
+    border: 1px solid #c06363; /* Borda para destacar a "tela" */
+    border-radius: 9px;     /* Cantos arredondados */
     overflow: hidden;       /* Garante que a imagem respeite os cantos arredondados */
 }
 
@@ -171,3 +171,27 @@ foto-perfil {
     padding: 15px;          /* Dá respiro para o texto não encostar nas bordas */
 }
 
+section {
+  background: #000000dc;
+  width: 95%;          /* Aumentado de 90% para 95% (deixa as margens laterais menores) */
+  max-width: 1400px;   /* Aumentado de 1100px para 1400px (permite que fiquem bem mais largos) */
+  margin: 40px auto;
+  padding: 30px;
+}
+
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start; /* Faz cada cartão ter exatamente a altura do seu texto */
+}
+
+.card-body {
+  padding: 16px 16px 8px 16px; /* Diminui o espaço vazio na parte de baixo do cartão */
+}
+
+/* Remove o espaço extra que o navegador coloca depois do último parágrafo */
+.card-body p:last-child {
+  margin-bottom: 0;
+}
