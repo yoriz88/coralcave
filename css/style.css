@@ -55,3 +55,10 @@
 .card-btn:hover {
   background: #004c99;
 }
+
+
+  .lista-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Cria o espaço entre as linhas */
+  }
